@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+Build/
+.swiftpm/
+windows/**/bin/
+windows/**/obj/
+.vs/
+artifacts/
+*.user
+*.suo
